@@ -1,0 +1,17 @@
+.nav{
+    display: flex;
+}
+
+.navBar{
+    display: flex;
+    margin-top: 80px;
+    gap: 60px;
+}
+
+.header{
+    margin-left: 100px;
+}
+
+.nae{
+    margin-left: 180px;
+}
