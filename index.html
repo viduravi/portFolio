@@ -1,35 +1,156 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Port Folio</title>
-
-    <link rel="stylesheet" href="css/main.css">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Viduravi Adithya — Portfolio</title>
+    <link rel="stylesheet" href="css/main.css" />
 </head>
 
 <body>
-    
-    <div class="nav">
-        <div class="navBar">
-            <img src="" alt="">
-            <a href="">Home</a>
-            <a href="">About</a>
-            <a href="">Skills</a>
-            <a href="">Contact</a>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <div class="brand">Viduravi<span class="dot">._</span></div>
+            <nav class="main-nav">
+                <a href="#home">//home</a>
+                <a href="#expertise">//expertise</a>
+                <a href="#work">//work</a>
+                <a href="#experience">//experience</a>
+                <a href="#contact">//contact</a>
+            </nav>
         </div>
-    </div>
+    </header>
 
-    <div class="header">
-        <h1>Building the future,</h1>
-        <h1>One code at a time.</h1>
-    </div>
-    <div class="name">
-        <h3>- Viduravi Adithya</h3>
-    </div>
+    <main>
+        <!-- HERO -->
+        <section id="home" class="hero">
+            <div class="container hero-inner">
+                <h1 class="hero-name">VIDURAVI ADITHYA</h1>
+                <p class="hero-sub">SOFTWARE ENGINEER, FRONT END &amp; APP DEVELOPER</p>
+                <p class="hero-stack">(FULL STACK)</p>
+            </div>
+        </section>
 
-    <script>"js/main.js"</script>
+        <!-- EXPERTISE -->
+        <section id="expertise" class="expertise">
+            <div class="container">
+                <h2 class="section-title">My Expertise</h2>
+                <div class="cards">
+                    <article class="card">
+                        <h3>Software<br />Development</h3>
+                        <p>Experienced in both functional and OOP: Dart, Python, Java, JavaScript, TypeScript.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Frontend Dev<br />React, Next.JS</h3>
+                        <p>Passionate about UI/UX. Over 5 years of development experience in HTML, CSS, JS, React and
+                            NextJS frameworks.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Flutter Dev<br />Android, iOS</h3>
+                        <p>Skilled in developing hybrid mobile apps and cross-platform solutions using the Flutter
+                            framework.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK -->
+        <section id="work" class="work">
+            <div class="container work-inner">
+                <div class="work-left">
+                    <h2 class="work-title">My<br />Work</h2>
+                    <p class="work-desc">This is a desktop-based application designed to manage student records
+                        efficiently. Built using Java Swing, the system offers a graphical interface for handling all
+                        aspects of student data management.</p>
+                </div>
+
+                <div class="work-right">
+                    <div class="project-highlight">
+                        <div class="project-image small"></div>
+                        <div class="project-caption">Student Management System<br />Java (Swing-based)</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container filters">
+                <div class="filter-label">Filter by*</div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">//all</button>
+                    <button class="filter-btn" data-filter="web">//web Development</button>
+                    <button class="filter-btn" data-filter="java">//java</button>
+                </div>
+            </div>
+
+            <div class="container projects-grid" id="projects">
+                <div class="project" data-cat="web">
+                    <div class="thumb icon mart"></div>
+                    <div class="title">i Mart</div>
+                </div>
+
+                <div class="project" data-cat="web">
+                    <div class="thumb icon itax"></div>
+                    <div class="title">i Tax Calc</div>
+                </div>
+
+                <div class="project" data-cat="web">
+                    <div class="thumb icon icalc"></div>
+                    <div class="title">iCalc</div>
+                </div>
+
+                <div class="project" data-cat="java">
+                    <div class="thumb project-screenshot"></div>
+                    <div class="title">Student Management System</div>
+                </div>
+
+                <div class="project" data-cat="web">
+                    <div class="thumb icon watertank"></div>
+                    <div class="title">Water Tank</div>
+                </div>
+
+                <div class="project" data-cat="web">
+                    <div class="thumb icon numberconvert"></div>
+                    <div class="title">Number Converter</div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACT / FOOTER -->
+        <section id="contact" class="contact">
+            <div class="container contact-inner">
+                <div class="contact-left">
+                    <h3 class="contact-title">Available for select freelance<br />opportunities</h3>
+                    <p class="contact-copy">Have an exciting project you need help with? Send me an email or contact me
+                        via instant message!</p>
+                    <ul class="links">
+                        <li>wviduraviadithya@gmail.com</li>
+                        <li>LinkedIn</li>
+                        <li>GitHub</li>
+                        <li>Instagram</li>
+                    </ul>
+                </div>
+
+                <div class="contact-right">
+                    <form class="contact-form" onsubmit="return false;">
+                        <div class="row">
+                            <input type="text" placeholder="First Name" />
+                            <input type="text" placeholder="Last Name" />
+                        </div>
+                        <input type="email" placeholder="e-mail :" />
+                        <input type="text" placeholder="subject" />
+                        <textarea placeholder="massage"></textarea>
+                        <button class="submit">submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="js/main.js"></script>
 </body>
 
 </html>
